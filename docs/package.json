@@ -9,14 +9,14 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.3",
-    "@astrojs/starlight": "^0.42.6",
-    "@iconify-json/lucide": "^1.2.142",
+    "@astrojs/markdown-satteri": "^0.5.1",
+    "@astrojs/starlight": "^0.43.4",
+    "@iconify-json/lucide": "^1.2.169",
     "@iconify-json/mdi": "^1.2.0",
-    "@iconify-json/simple-icons": "^1.2.99",
-    "@iconify-json/tabler": "^1.2.42",
-    "astro": "^7.3.8",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/tabler": "^1.2.54",
+    "astro": "^7.5.3",
     "astro-icon": "^1.1.5",
-    "sharp": "^0.35.4"
+    "sharp": "^0.35.6"
   }
 }
