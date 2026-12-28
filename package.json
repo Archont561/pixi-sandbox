@@ -27,9 +27,9 @@
     "docs:preview": "turbo run preview --filter=pixi-sandbox-docs"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
+    "@biomejs/biome": "2.6.12",
     "backlog.md": "^1.53.0",
-    "skills": "^1.7.2",
-    "turbo": "^2.11.5"
+    "skills": "^1.12.2",
+    "turbo": "^2.11.17"
   }
 }
